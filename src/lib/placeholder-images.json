@@ -1,3 +1,136 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "Logo of Seram Bagian Timur Regency",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/konfigurasi/logo/1747969479_c349b8e3fb19acb6dd2e.png",
+      "imageHint": "government logo"
+    },
+    {
+      "id": "banner-1",
+      "description": "Banner Info Sagu",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/banner/1754963006_59ac6c7a570dfe2621e4.jpg",
+      "imageHint": "nature landscape"
+    },
+    {
+      "id": "banner-2",
+      "description": "Banner BangSagu",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/banner/1753431238_85ef468d6f36efd3bf9e.jpg",
+      "imageHint": "community meeting"
+    },
+    {
+      "id": "article-1",
+      "description": "Image for article about JPTP Sekda selection",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1757950806_e36399725f37a2cf8d0e.jpg",
+      "imageHint": "official document"
+    },
+    {
+      "id": "article-2",
+      "description": "Image for article about PPPK formations",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1757816789_a25c2b437175709bf6ab.jpg",
+      "imageHint": "government building"
+    },
+    {
+      "id": "article-3",
+      "description": "Image for article about Sago downstreaming program",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1756015812_d911a94c206d4f4a93f7.png",
+      "imageHint": "agriculture sago"
+    },
+    {
+      "id": "article-4",
+      "description": "Image for article about Indonesian Independence Day celebration",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1754214685_6c0fb8701d219c220a72.png",
+      "imageHint": "celebration festival"
+    },
+    {
+      "id": "article-5",
+      "description": "Image for article about SBT Expo",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1754267146_bcf34df2cdf219a79a1d.jpeg",
+      "imageHint": "expo event"
+    },
+    {
+      "id": "article-6",
+      "description": "Image for article about Sago production FGD",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1762336264_1006de4287c50ba399c0.jpg",
+      "imageHint": "group discussion"
+    },
+    {
+      "id": "article-7",
+      "description": "Image for article about IDI anniversary",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1761894096_49671d4e591a06c78844.jpg",
+      "imageHint": "health event"
+    },
+    {
+      "id": "article-8",
+      "description": "Image for article about IDI management inauguration",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1761826577_3d96f31c31b660c0c134.jpg",
+      "imageHint": "official ceremony"
+    },
+    {
+      "id": "article-9",
+      "description": "Image for article about mother tongue festival",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1761493711_c4808c18d8beecabecab.jpg",
+      "imageHint": "cultural festival"
+    },
+    {
+      "id": "article-10",
+      "description": "Image for article about land certificate handover",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1760870621_2d7f3d7ac99036ea3786.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "article-11",
+      "description": "Image for article about food prices",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/berita/1759301210_0a1e1a87cf6c15b737f4.jpg",
+      "imageHint": "market food"
+    },
+    {
+      "id": "infographic-1",
+      "description": "Infographic Ukar Sengan",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/infografis/1753488090_8a3c69f874e4f41bcaec.jpg",
+      "imageHint": "infographic chart"
+    },
+    {
+      "id": "infographic-2",
+      "description": "Infographic Info Haji",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/informasi/infografis/1753487976_68d97f7b263d5b188317.jpg",
+      "imageHint": "infographic travel"
+    },
+    {
+      "id": "link-kemenpan-rb",
+      "description": "Logo Kemenpan RB",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/linkterkait/1747979294_945a537047317a215af1.png",
+      "imageHint": "government logo"
+    },
+    {
+      "id": "link-oss",
+      "description": "Logo OSS",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/linkterkait/1682579463_a43db32ae5ae81fc0a2f.png",
+      "imageHint": "logo"
+    },
+    {
+      "id": "link-sdpdn-kemendagri",
+      "description": "Logo SDPDN Kemendagri",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/linkterkait/1747978911_b99efa6b2f0c8ec90482.png",
+      "imageHint": "government logo"
+    },
+    {
+      "id": "link-kemendesa",
+      "description": "Logo Kemendesa",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/linkterkait/1747979183_233c50d2e19c9e4d1ef2.png",
+      "imageHint": "government logo"
+    },
+    {
+      "id": "link-kemenkomdigi",
+      "description": "Logo Kemenkomdigi",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/linkterkait/1747978492_6b2f4cb6eff06a15ec12.png",
+      "imageHint": "government logo"
+    },
+    {
+      "id": "link-lapor",
+      "description": "Logo Lapor.go.id",
+      "imageUrl": "https://www.serambagiantimurkab.go.id/public/img/linkterkait/1681902947_870056369b988232f4ff.png",
+      "imageHint": "logo text"
+    }
+  ]
 }
